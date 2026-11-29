@@ -242,6 +242,7 @@ depending on your needs and wants.
 - [Netguard](https://www.netguard.me/) - application firewall (Android)
 - [Lockdown](https://lockdownhq.com/) - application firewall (iOS)
 - [Simple Apps](https://www.simplemobiletools.com/) - all can be found on F-Droid 
+- [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM) - open source AI chat, vision and speech-to-text that runs on the phone, no account
 
 # Password managers
 - [Bitwarden](https://bitwarden.com/) 
