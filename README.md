@@ -344,6 +344,7 @@ We are “as close to free software foundations respects your freedom as possibl
 
 ## Websites
 - [Stop using Facebook](https://www.stopusingfacebook.co/) 
+- [QuorumProof Zero-Egress PII Tokenizer](https://quorumproof.com/tools/zero-egress-pii-hmac-tokenizer/) - Client-side browser HMAC-SHA256 tokenizer that scrambles sensitive fields locally without uploading data
 
  
 ## Basic privacy tutorials
