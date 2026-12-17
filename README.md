@@ -317,6 +317,7 @@ We are “as close to free software foundations respects your freedom as possibl
 - [Awesome anti censorship list](https://github.com/danoctavian/awesome-anti-censorship)
 - [Awesome list of piracy](https://github.com/Igglybuff/awesome-piracy#how-to-use-this-list)
 - [Complete list of Google alternatives](https://www.techspot.com/news/80729-complete-list-alternatives-all-google-products.html)
+- [awesome-privacy-analytics](https://github.com/open-lists/awesome-privacy-analytics) - Web and product analytics that work without cookies or run on your own server
  
  # Education
  
