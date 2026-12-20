@@ -260,6 +260,7 @@ depending on your needs and wants.
 - [Cryptomator](https://cryptomator.org/) - encrypt backups before sending it to the cloud for Linux, MacOS and Windows
 - [LibremOne](https://librem.one/) - paid for secure chat, email, vpn, social media, etc.
 - [MetadataRemover.ai](https://metadataremover.ai/) - Open-source browser toolkit that inspects and removes supported file metadata locally without uploads or an account.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open-source (`CC BY 4.0`) clinical and nutrition reference toolkit featuring 16 client-side WHO Asia-Pacific health calculators that compute locally in the browser with no account or personal health data uploads.
 
 # Hardware
 - https://www.pine64.org/ - Opensource phones, laptops, smartwatches, IOT, IP camera, etc
