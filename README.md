@@ -147,6 +147,7 @@ A list of opensource privacy centred software, tools, hardware, services, web si
 # Web Browser Extensions
 > Be careful with addons. You cannot trust them but you also cannot use a browser without them.
 - [Browser privacy checker](https://panopticlick.eff.org/)
+- [Frame Leak Test](https://frameprivacy.com/leak-test) - Free browser test for DNS, WebRTC, and IPv6 leaks, fingerprinting exposure, and Global Privacy Control
 - [Privacy Badger](https://www.eff.org/privacybadger) Privacy Badger blocks spying ads and invisible trackers.
 - [HTTPS Everywhere](https://www.eff.org/https-everywhere) HTTPS Everywhere is a Firefox, Chrome, and Opera extension that encrypts your communications with many major websites, making your browsing more secure.
 - [uBlock Origin](https://github.com/gorhill/uBlock) :star2: An efficient blocker for Chromium and Firefox. Fast and lean.
@@ -157,6 +158,7 @@ A list of opensource privacy centred software, tools, hardware, services, web si
 - [Random user agent](https://addons.mozilla.org/en-US/firefox/addon/random_user_agent/)
 - [umatix](https://addons.mozilla.org/en-US/firefox/addon/umatrix/?src=search)- deny cookies, XHR, frames, scripts also for first parties, activate is manually only if necessary
 - [decentraleyes](https://addons.mozilla.org/en-US/firefox/addon/decentraleyes/?src=search) - protection against tracking
+- [Frame](https://github.com/frameprivacy/frame-extension) - Open-source (MIT) Manifest V3 extension for Firefox, Chromium browsers, and Safari with WebRTC IP leak protection, tracking link cleanup, fingerprinting protection, and Global Privacy Control
 
 # Other browser settings
 - https://github.com/pyllyukko/user.js - take your time with this one
@@ -260,6 +262,7 @@ depending on your needs and wants.
 - [Cryptomator](https://cryptomator.org/) - encrypt backups before sending it to the cloud for Linux, MacOS and Windows
 - [LibremOne](https://librem.one/) - paid for secure chat, email, vpn, social media, etc.
 - [MetadataRemover.ai](https://metadataremover.ai/) - Open-source browser toolkit that inspects and removes supported file metadata locally without uploads or an account.
+- [Frame Data-Broker Opt-Out Directory](https://frameprivacy.com/tools/data-brokers) - Free searchable directory of data broker and people-search opt-out pages for Canada, the United States, and Europe
 
 # Hardware
 - https://www.pine64.org/ - Opensource phones, laptops, smartwatches, IOT, IP camera, etc
