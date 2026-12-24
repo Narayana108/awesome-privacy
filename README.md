@@ -260,6 +260,7 @@ depending on your needs and wants.
 - [Cryptomator](https://cryptomator.org/) - encrypt backups before sending it to the cloud for Linux, MacOS and Windows
 - [LibremOne](https://librem.one/) - paid for secure chat, email, vpn, social media, etc.
 - [MetadataRemover.ai](https://metadataremover.ai/) - Open-source browser toolkit that inspects and removes supported file metadata locally without uploads or an account.
+- [PDF Redaction & Metadata Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) - MIT-licensed, zero-upload browser checker and CLI that inspects PDFs locally for unstripped text under black-box redaction overlays, residual `/Info` & XMP metadata, and incremental `%%EOF` saves (read-only audit; pairs with `mat2` / `qpdf` for cleanup).
 
 # Hardware
 - https://www.pine64.org/ - Opensource phones, laptops, smartwatches, IOT, IP camera, etc
