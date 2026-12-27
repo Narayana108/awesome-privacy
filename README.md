@@ -146,7 +146,8 @@ A list of opensource privacy centred software, tools, hardware, services, web si
  
 # Web Browser Extensions
 > Be careful with addons. You cannot trust them but you also cannot use a browser without them.
-- [Browser privacy checker](https://panopticlick.eff.org/)
+- [Browser privacy checker](https://coveryourtracks.eff.org/) - EFF's Cover Your Tracks (formerly Panopticlick): tests tracker blocking and how unique your fingerprint is.
+- [Browser Fingerprint Test](https://alexi.sh/tools/browser-fingerprint-test) - Shows 19 fingerprint signals (canvas, WebGL, audio, fonts, timezone) with a uniqueness score. Runs locally in the browser, nothing is uploaded.
 - [Privacy Badger](https://www.eff.org/privacybadger) Privacy Badger blocks spying ads and invisible trackers.
 - [HTTPS Everywhere](https://www.eff.org/https-everywhere) HTTPS Everywhere is a Firefox, Chrome, and Opera extension that encrypts your communications with many major websites, making your browsing more secure.
 - [uBlock Origin](https://github.com/gorhill/uBlock) :star2: An efficient blocker for Chromium and Firefox. Fast and lean.
