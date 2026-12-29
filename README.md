@@ -260,6 +260,7 @@ depending on your needs and wants.
 - [Cryptomator](https://cryptomator.org/) - encrypt backups before sending it to the cloud for Linux, MacOS and Windows
 - [LibremOne](https://librem.one/) - paid for secure chat, email, vpn, social media, etc.
 - [MetadataRemover.ai](https://metadataremover.ai/) - Open-source browser toolkit that inspects and removes supported file metadata locally without uploads or an account.
+- [Zib](https://zibvault.org/) - Free, open-source (MIT) vault with no account that encrypts a letter and small files in the browser. The encrypted record can be opened offline from a [documented format](https://github.com/Santiago1971/zib/tree/main/offline-verify), with test vectors and an independent decryptor.
 
 # Hardware
 - https://www.pine64.org/ - Opensource phones, laptops, smartwatches, IOT, IP camera, etc
