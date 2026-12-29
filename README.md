@@ -71,6 +71,7 @@ A list of opensource privacy centred software, tools, hardware, services, web si
 - [Riot](https://riot.im) - Feature rich, encrypted chat messenger for phone and pc
 - [Keybase](https://keybase.io/) - Feature rich, encrypted chat messenger for phone and pc
 - [Semaphor](https://spideroak.com/semaphor/) - Feature rich, encrypted chat messenger for phone and pc
+- [Alook](https://alook.ai) - Open-source (Apache-2.0) self-hostable team chat workspace where local AI coding agents run on your own computer so code, git credentials, and subscriptions never leave your machine
 
 ## Youtube alternatives
 >Youtube does not support freespeech and may remove your videos if they dont like
