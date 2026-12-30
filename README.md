@@ -317,6 +317,7 @@ We are “as close to free software foundations respects your freedom as possibl
 - [Awesome anti censorship list](https://github.com/danoctavian/awesome-anti-censorship)
 - [Awesome list of piracy](https://github.com/Igglybuff/awesome-piracy#how-to-use-this-list)
 - [Complete list of Google alternatives](https://www.techspot.com/news/80729-complete-list-alternatives-all-google-products.html)
+- [Leaving Google with Altworthy](https://altworthy.com/leave/google) - Compare replacements for individual Google apps, check who owns them and track which apps you have stopped using in this browser.
  
  # Education
  
