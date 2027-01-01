@@ -240,6 +240,7 @@ depending on your needs and wants.
 - [Scrambled Exif](https://f-droid.org/app/com.jarsilio.android.scrambledeggsif) - Remove the metadata from your pictures before sharing them
 - [Exodus Privacy](https://f-droid.org/app/org.eu.exodus_privacy.exodusprivacy) - Show trackers and permissions from other installed apps
 - [Netguard](https://www.netguard.me/) - application firewall (Android)
+- [Workbench VPN](https://proxyworkbench.com/) - Free open-source VPN that finds public servers by itself, no account needed
 - [Lockdown](https://lockdownhq.com/) - application firewall (iOS)
 - [Simple Apps](https://www.simplemobiletools.com/) - all can be found on F-Droid 
 
